@@ -1,10 +1,9 @@
-<a href="https://yatharth-patel-portfolio.vercel.app/"><img width="100%" src="./assets/arcade-marquee.svg" alt="Yatharth Patel — Ahmedabad, India. Open the portfolio profile selector."></a>
+<h1 align="center">Yatharth Patel</h1>
+<p align="center">Computer Engineering · Web apps · Applied machine learning<br><a href="https://yatharth-patel-portfolio.vercel.app/">Explore my portfolio ↗</a> · <a href="https://yatharth-patel-portfolio.vercel.app/assets/yatharth-patel-resume.pdf">Résumé (PDF) ↗</a></p>
 
-<p align="center"><a href="https://yatharth-patel-portfolio.vercel.app/professional/"><img width="49%" src="./assets/engineering-console.svg" alt="Engineering — explore models and case studies"></a> <a href="https://yatharth-patel-portfolio.vercel.app/creative/"><img width="49%" src="./assets/after-hours-console.svg" alt="After Hours — enter the games and pixel-art portfolio"></a></p>
+<p align="center"><img src="./test-runs.svg" alt="Violet illustrations of a grade chart, a machine reading, and an inspection checklist"></p>
 
-I’m a final-year computer engineering student looking for a software or applied ML internship. Try changing a machine’s alert threshold in [ShiftCheck](https://shiftcheck-one.vercel.app/), or see how far you can swing in [Midnight Web Run](https://yatharth-patel-portfolio.vercel.app/creative/web-run/).
-
-[Download my résumé](https://yatharth-patel-portfolio.vercel.app/assets/yatharth-patel-resume.pdf) · [Get in touch](mailto:patelyatharth14@gmail.com)
+I’m a final-year Computer Engineering student. I build browser games and web apps, and I’m exploring how to measure prediction errors in machine learning. I’m looking for internship opportunities in software development and applied ML.
 
 <details>
 <summary>Preview my portfolio</summary>
