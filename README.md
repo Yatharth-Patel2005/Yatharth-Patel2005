@@ -32,6 +32,38 @@ Follow a workshop inspection from assignment and due date to recorded findings.
 
 </details>
 
+
+## 🎮 Last Shift
+
+**A one-minute mystery.** A simulated workshop has one inspection slot left. Pick the machine whose readings deserve it, then open your choice to see what happens.
+
+| Machine | Vibration trend | Other clues |
+| :-- | :-- | :-- |
+| A · Cutter | 2 → 8 → 2 | The spike coincided with a single tool change. |
+| B · Press | 2 → 4 → 7 | Temperature rose on all three readings, even though the load stayed level. |
+| C · Lathe | 5 → 5 → 5 | Temperature and load stayed level. |
+
+<details>
+<summary>Inspect A · Cutter</summary>
+
+**False alarm.** The spike cleared on the next reading. Your inspection slot is spent, and the press is still acting up. Close this result and try another machine.
+
+</details>
+
+<details>
+<summary>Inspect B · Press</summary>
+
+**Case solved.** Vibration and temperature climbed together under the same load. In this fictional run, the inspection finds a worn bearing. You caught it before the simulated breakdown.
+
+</details>
+
+<details>
+<summary>Inspect C · Lathe</summary>
+
+**Missed it.** The lathe had a higher starting vibration than the press, but its readings stayed stable. Look for the machine whose readings changed together over time.
+
+</details>
+
 ### Explore more
 
 - [Framecraft](https://github.com/Yatharth-Patel2005/framecraft-python-lab) · Practice Python, pandas, and model evaluation.
