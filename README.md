@@ -1,9 +1,12 @@
-<h1 align="center">Yatharth Patel</h1>
-<p align="center">Computer Engineering · Web apps · Applied machine learning<br><a href="https://yatharth-patel-portfolio.vercel.app/">Explore my portfolio ↗</a> · <a href="https://yatharth-patel-portfolio.vercel.app/assets/yatharth-patel-resume.pdf">Résumé (PDF) ↗</a></p>
+[![Yatharth Patel · Computer Engineering · Ahmedabad, India](./assets/profile-landscape.svg)](https://yatharth-patel-portfolio.vercel.app/)
 
-<p align="center"><img src="./test-runs.svg" alt="Violet illustrations of a grade chart, a machine reading, and an inspection checklist"></p>
+I build tools that help people interpret model predictions. After hours, I make browser games about lantern-lit islands, constellation puzzles, and swinging across rooftops.
 
-I’m a final-year Computer Engineering student. I build browser games and web apps, and I’m exploring how to measure prediction errors in machine learning. I’m looking for internship opportunities in software development and applied ML.
+| Engineering | After hours |
+| :--- | :--- |
+| Change an alert threshold in **ShiftCheck** and see which machine failures slip through. [Explore my case studies ↗](https://yatharth-patel-portfolio.vercel.app/professional/) | Catch a web, release at the bottom of the arc, and chase the beacon in **Midnight Web Run**. [Enter the arcade ↗](https://yatharth-patel-portfolio.vercel.app/creative/#play) |
+
+**Open to internships in software development and applied ML.** [Résumé (PDF)](https://yatharth-patel-portfolio.vercel.app/assets/yatharth-patel-resume.pdf) · [Email me](mailto:patelyatharth14@gmail.com)
 
 <details>
 <summary>Preview my portfolio</summary>
