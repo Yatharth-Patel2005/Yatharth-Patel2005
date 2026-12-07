@@ -68,3 +68,9 @@ Follow a workshop inspection from assignment and due date to recorded findings.
 
 - [Framecraft](https://github.com/Yatharth-Patel2005/framecraft-python-lab) · Practice Python, pandas, and model evaluation.
 - [Quiet Grove](https://github.com/Yatharth-Patel2005/quiet-grove-daily) · Try a mood check-in or a guided journal prompt.
+
+## Contribution snake
+
+![Animated mint snake weaving through my violet GitHub contribution grid](./contribution-snake.svg)
+
+*Based on a snapshot of my public contribution grid.*
