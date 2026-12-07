@@ -90,4 +90,4 @@ Follow a workshop inspection from assignment and due date to recorded findings.
 
 ## Midnight web run
 
-![Spider-Man shoots two webs across illuminated towers and swings back](./assets/spider-swing.svg)
+![Spider-Man shoots two webs across illuminated towers and swings back](https://raw.githubusercontent.com/Yatharth-Patel2005/Yatharth-Patel2005/e47a56b75dac916ce43cba227982af2fe21282f5/assets/spider-swing.svg)
