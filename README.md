@@ -37,11 +37,13 @@ Follow a workshop inspection from assignment and due date to recorded findings.
 
 ## Play in your browser
 
-**[Play Mosslight ↗](https://yatharth-patel2005.github.io/OrbitRelay/mosslight/)** · Sail between islands, follow clues from three villagers and recover the wind sail. Start with Mira at Willow Quay.
+**[Visit Night Arcade ♫](https://yatharth-patel2005.github.io/Mosslight/arcade/)** · Play both games and turn on the original soundtrack.
+
+**[Play Mosslight ↗](https://yatharth-patel2005.github.io/Mosslight/)** · Sail between islands, follow clues from three villagers and recover the wind sail. Start with Mira at Willow Quay.
 
 **[Play Orbit Relay ↗](https://yatharth-patel2005.github.io/OrbitRelay/)** · Clear a 5 × 5 board in as few moves as possible. Try the daily puzzle or choose from 1,024 levels.
 
-[Game source and tests](https://github.com/Yatharth-Patel2005/OrbitRelay)
+[Mosslight source](https://github.com/Yatharth-Patel2005/Mosslight) · [Orbit Relay source and tests](https://github.com/Yatharth-Patel2005/OrbitRelay)
 
 ## 🎮 Last Shift
 
