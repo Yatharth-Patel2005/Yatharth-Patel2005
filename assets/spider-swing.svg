@@ -1,9 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-labelledby="t d"><title id="t">Midnight web run</title><desc id="d">Spider-Man fires two webs over illuminated towers, exits the frame and swings back from the same side.</desc><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#07152c"/><stop offset="1" stop-color="#345078"/></linearGradient><linearGradient id="red"><stop stop-color="#932538"/><stop offset=".46" stop-color="#fb4c54"/><stop offset="1" stop-color="#a71b35"/></linearGradient><g id="sp" stroke="#121b34" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
-<path fill="#1b477c" d="M-7 12Q-18 11-30 23L-52 17Q-59 16-58 21L-33 38Q-29 40-24 36L-4 26Q5 30 12 16Z"/>
-<path fill="url(#red)" d="M-48 19l-13-8q-10-6-11-2l8 12 15 7Z"/>
-<path fill="#285993" d="M4 11q13 2 22 19l12-14 9 4-14 26q-4 5-9 0L2 28-6 22Z"/>
-<path fill="url(#red)" d="m36 18 5-15q3-5 7-3l2 19-8 9Z"/>
-<path fill="url(#red)" d="M-14-23q10-10 23-5l12 5q2 14-9 28L7 17q-12 9-24-3l4-13Z"/>
+<g id="swing-legs">
+<!-- Fold the far knee outward and trail the near leg diagonally down. -->
+<path fill="#32649b" d="M-8 10Q-20 12-32 23L-47 35Q-53 39-48 45Q-45 49-37 46L-11 33Q1 27 4 19Z"/>
+<path fill="#315789" d="M-40 46Q-46 50-52 44L-66 24-58 18-40 34-33 37Z"/>
+<path fill="url(#red)" d="M-52 39-64 25Q-67 21-67 17L-72 6Q-74 0-70 0Q-66 1-62 6L-52 15-53 20-43 30Z"/>
+<path fill="#4874b1" d="M-4 14Q5 11 13 18L29 36Q34 40 33 47L27 66 15 65 17 48-2 34Q-11 24-4 14Z"/>
+<path fill="url(#red)" d="M15 59 30 61 24 82Q23 87 28 91L37 97Q40 102 33 103L14 97Q10 95 11 88Z"/>
+<path fill="none" stroke="#9ec8f4" stroke-width="2.3" d="M-16 19-40 37M8 20q12 9 18 21"/>
+<path fill="none" stroke="#ed9d9c" stroke-width="1.8" d="m-62 19 9-6m-6 14 9-6m65 48 12 2m-14 7 12 2m-13 7 10 3"/>
+</g><path fill="url(#red)" d="M-14-23q10-10 23-5l12 5q2 14-9 28L7 17q-12 9-24-3l4-13Z"/>
 <path fill="#244e81" d="m-13-14 9 17-7 12-6-2 4-14Z"/>
 <path fill="url(#red)" d="M8-25q8-5 15-12l17-12 9-9 4 2-5 8-9 5-14 17-12 13Z"/>
 <path fill="url(#red)" d="M-11-25q-11 0-19 11l-17-2-9-5-4 1 4 6 8 4 20 5q4 1 9-3l10-9Z"/>
