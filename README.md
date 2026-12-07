@@ -1,6 +1,8 @@
 <h1 align="center">Yatharth Patel</h1>
 <p align="center">Computer Engineering · Web apps · Applied machine learning<br><a href="https://yatharth-patel-portfolio.vercel.app/">Explore my portfolio ↗</a></p>
 
+<p align="center"><img src="./test-runs.svg" alt="Violet illustrations of a grade chart, a machine reading, and an inspection checklist"></p>
+
 ## Pick a test run
 
 <details open>
