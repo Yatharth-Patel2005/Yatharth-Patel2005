@@ -1,12 +1,10 @@
-[![Yatharth Patel · Computer Engineering · Ahmedabad, India](./assets/profile-landscape.svg)](https://yatharth-patel-portfolio.vercel.app/)
+<a href="https://yatharth-patel-portfolio.vercel.app/"><img width="100%" src="./assets/arcade-marquee.svg" alt="Yatharth Patel — Ahmedabad, India. Open the portfolio profile selector."></a>
 
-I build tools that help people interpret model predictions. After hours, I make browser games about lantern-lit islands, constellation puzzles, and swinging across rooftops.
+<p align="center"><a href="https://yatharth-patel-portfolio.vercel.app/professional/"><img width="49%" src="./assets/engineering-console.svg" alt="Engineering — explore models and case studies"></a> <a href="https://yatharth-patel-portfolio.vercel.app/creative/"><img width="49%" src="./assets/after-hours-console.svg" alt="After Hours — enter the games and pixel-art portfolio"></a></p>
 
-| Engineering | After hours |
-| :--- | :--- |
-| Change an alert threshold in **ShiftCheck** and see which machine failures slip through. [Explore my case studies ↗](https://yatharth-patel-portfolio.vercel.app/professional/) | Catch a web, release at the bottom of the arc, and chase the beacon in **Midnight Web Run**. [Enter the arcade ↗](https://yatharth-patel-portfolio.vercel.app/creative/#play) |
+I’m a final-year computer engineering student looking for a software or applied ML internship. Try changing a machine’s alert threshold in [ShiftCheck](https://shiftcheck-one.vercel.app/), or see how far you can swing in [Midnight Web Run](https://yatharth-patel-portfolio.vercel.app/creative/web-run/).
 
-**Open to internships in software development and applied ML.** [Résumé (PDF)](https://yatharth-patel-portfolio.vercel.app/assets/yatharth-patel-resume.pdf) · [Email me](mailto:patelyatharth14@gmail.com)
+[Download my résumé](https://yatharth-patel-portfolio.vercel.app/assets/yatharth-patel-resume.pdf) · [Get in touch](mailto:patelyatharth14@gmail.com)
 
 <details>
 <summary>Preview my portfolio</summary>
