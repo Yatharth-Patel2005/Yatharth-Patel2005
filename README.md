@@ -1,19 +1,18 @@
 <h1 align="center">Yatharth Patel</h1>
 <p align="center">Computer Engineering · Web apps · Applied machine learning<br><a href="https://yatharth-patel-portfolio.vercel.app/">Explore my portfolio ↗</a> · <a href="https://yatharth-patel-portfolio.vercel.app/assets/yatharth-patel-resume.pdf">Résumé (PDF) ↗</a></p>
 
-
+<p align="center"><img src="./test-runs.svg" alt="Violet illustrations of a grade chart, a machine reading, and an inspection checklist"></p>
 
 I’m a final-year Computer Engineering student. I build browser games and web apps, and I’m exploring how to measure prediction errors in machine learning. I’m looking for internship opportunities in software development and applied ML.
 
-## Choose your profile
+<details>
+<summary>Preview my portfolio</summary>
 
-[![Creative and Professional portfolio selector](https://github.com/user-attachments/assets/f33b5f75-0246-4523-8a22-38ff910a6cd0)](https://yatharth-patel-portfolio.vercel.app/)
+[![Preview the creative portfolio](./assets/spider-swing.svg)](https://yatharth-patel-portfolio.vercel.app/creative/)
 
-[Creative · Games and animation](https://yatharth-patel-portfolio.vercel.app/creative/)　 ·　 [Professional · Engineering case studies](https://yatharth-patel-portfolio.vercel.app/professional/)
+</details>
 
 ## Pick a test run
-
-![Three interactive projects](./test-runs.svg)
 
 <details open>
 <summary><strong>Gradefold</strong> · What happens if my internal marks drop?</summary>
