@@ -8,7 +8,7 @@ I’m a final-year Computer Engineering student. I build browser games and web a
 <details>
 <summary>Preview my portfolio</summary>
 
-[![Preview the  portfolio]([https://yatharth-patel-portfolio.vercel.app/])
+[![Preview the  portfolio]((./assets/spider-swing.svg)](https://yatharth-patel-portfolio.vercel.app/creative/))
 
 </details>
 
