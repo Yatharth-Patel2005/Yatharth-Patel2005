@@ -5,6 +5,13 @@
 
 I’m a final-year Computer Engineering student. I build browser games and web apps, and I’m exploring how to measure prediction errors in machine learning. I’m looking for internship opportunities in software development and applied ML.
 
+<details>
+<summary>Preview my portfolio</summary>
+
+[![Portfolio homepage](https://github.com/user-attachments/assets/456a85e3-b911-49c2-86ca-936b8be429e0)](https://yatharth-patel-portfolio.vercel.app/)
+
+</details>
+
 ## Pick a test run
 
 <details open>
