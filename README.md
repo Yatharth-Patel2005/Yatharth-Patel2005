@@ -88,6 +88,6 @@ Follow a workshop inspection from assignment and due date to recorded findings.
 - [Framecraft](https://github.com/Yatharth-Patel2005/framecraft-python-lab) · Practice Python, pandas, and model evaluation.
 - [Quiet Grove](https://github.com/Yatharth-Patel2005/quiet-grove-daily) · Try a mood check-in or a guided journal prompt.
 
-## Night swing
+## Viaduct swing
 
-![Red-suit Spider-Man swinging above a moonlit violet skyline](./assets/spider-swing.svg)
+![Red-suit Spider-Man swinging across a sunlit railway viaduct](./assets/spider-swing.svg)
