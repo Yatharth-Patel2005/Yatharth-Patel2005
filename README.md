@@ -1,16 +1,36 @@
-## Hi there 👋
+<h1 align="center">Yatharth Patel</h1>
+<p align="center">Computer Engineering · Web apps · Applied machine learning<br><a href="https://yatharth-patel-portfolio.vercel.app/">Explore my portfolio ↗</a></p>
 
-<!--
-**Yatharth-Patel2005/Yatharth-Patel2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Pick a test run
 
-Here are some ideas to get you started:
+<details open>
+<summary><strong>Gradefold</strong> · What happens if my internal marks drop?</summary>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+In the GTU-style demo, save a baseline and move internal marks from 20 to 0. Then switch to University Records to explore actual course results.
+
+[Open Gradefold ↗](https://github.com/Yatharth-Patel2005/Gradefold)
+
+</details>
+
+<details>
+<summary><strong>ShiftCheck</strong> · Would this machine reading trigger an alert?</summary>
+
+Load the high-torque example, run a condition check, and see how the result changes when you adjust the readings.
+
+[Open ShiftCheck ↗](https://github.com/Yatharth-Patel2005/ShiftCheck)
+
+</details>
+
+<details>
+<summary><strong>Roundbook</strong> · Who checks the machine next?</summary>
+
+Follow a workshop inspection from assignment and due date to recorded findings.
+
+[Open Roundbook ↗](https://github.com/Yatharth-Patel2005/roundbook)
+
+</details>
+
+### Explore more
+
+- [Framecraft](https://github.com/Yatharth-Patel2005/framecraft-python-lab) · Practice Python, pandas, and model evaluation.
+- [Quiet Grove](https://github.com/Yatharth-Patel2005/quiet-grove-daily) · Try a mood check-in or a guided journal prompt.
