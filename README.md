@@ -3,6 +3,8 @@
 
 <p align="center"><img src="./test-runs.svg" alt="Violet illustrations of a grade chart, a machine reading, and an inspection checklist"></p>
 
+I’m a final-year Computer Engineering student. I build browser games and web apps, and I’m exploring how to measure prediction errors in machine learning. I’m looking for internship opportunities in software development and applied ML.
+
 ## Pick a test run
 
 <details open>
@@ -32,6 +34,14 @@ Follow a workshop inspection from assignment and due date to recorded findings.
 
 </details>
 
+
+## Play in your browser
+
+**[Play Mosslight ↗](https://yatharth-patel2005.github.io/OrbitRelay/mosslight/)** · Sail between islands, follow clues from three villagers and recover the wind sail. Start with Mira at Willow Quay.
+
+**[Play Orbit Relay ↗](https://yatharth-patel2005.github.io/OrbitRelay/)** · Clear a 5 × 5 board in as few moves as possible. Try the daily puzzle or choose from 1,024 levels.
+
+[Game source and tests](https://github.com/Yatharth-Patel2005/OrbitRelay)
 
 ## 🎮 Last Shift
 
