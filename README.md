@@ -46,11 +46,11 @@ Follow a workshop inspection from assignment and due date to recorded findings.
 
 **[Visit Night Arcade ♫](https://yatharth-patel2005.github.io/Mosslight/arcade/)** · Play Mosslight, Orbit Relay, and Briar Signal. Turn on the original soundtrack while you browse.
 
-**[Play Briar Signal ↗](https://yatharth-patel-portfolio.vercel.app/creative/briar-signal/)** · Escape a forest full of chasing roots across five levels.
-
 **[Play Mosslight ↗](https://yatharth-patel2005.github.io/Mosslight/)** · Sail between islands, follow clues from three villagers and recover the wind sail. Start with Mira at Willow Quay.
 
 **[Play Orbit Relay ↗](https://yatharth-patel2005.github.io/OrbitRelay/)** · Clear a 5 × 5 board in as few moves as possible. Try the daily puzzle or choose from 1,024 levels.
+
+**[Play Briar Signal ↗](https://yatharth-patel-portfolio.vercel.app/creative/briar-signal/)** · Escape a forest full of chasing roots across five levels.
 
 [Mosslight source](https://github.com/Yatharth-Patel2005/Mosslight) · [Orbit Relay source and tests](https://github.com/Yatharth-Patel2005/OrbitRelay)
 
