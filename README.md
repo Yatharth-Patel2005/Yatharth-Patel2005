@@ -50,17 +50,17 @@ Follow a workshop inspection from assignment and due date to recorded findings.
 
 **[Play Orbit Relay ↗](https://yatharth-patel2005.github.io/OrbitRelay/)** · Clear a 5 × 5 board in as few moves as possible. Try the daily puzzle or choose from 1,024 levels.
 
-**[Play Briar Signal ↗](https://yatharth-patel-portfolio.vercel.app/creative/briar-signal/)** · Escape a forest full of chasing roots across five levels.
+**[Play Briar Signal ↗](https://briar-signal.vercel.app/)** · Escape a forest full of chasing roots across eight levels.
 
 [Mosslight source](https://github.com/Yatharth-Patel2005/Mosslight) · [Orbit Relay source and tests](https://github.com/Yatharth-Patel2005/OrbitRelay) 
 
 ## Briar Signal
 
-Collect every lantern light, stun nearby roots, and reach the gate. Clear all five stages from Lantern Trail to The Old Heart as you navigate slow pools and damaging brambles. Each clear unlocks the next level, and your best times are saved on your device.
+Collect every lantern light, stun nearby roots, and reach the gate. Clear eight stages from Lantern Trail to Dawnspire. From Firefly Bend onward, blue fireflies refill a spent pulse. Each clear unlocks the next level, and your best times are saved on your device.
 
 Move with **WASD**, the **arrow keys**, or the on-screen touch controls. Press **Space** to use your lantern pulse.
 
-[Play Briar Signal ↗](https://yatharth-patel-portfolio.vercel.app/creative/briar-signal/) · [Source and tests](https://github.com/Yatharth-Patel2005/briar-signal)
+[Play Briar Signal ↗](https://briar-signal.vercel.app/) · [Source and tests](https://github.com/Yatharth-Patel2005/briar-signal)
 
 ## 🎮 Last Shift
 
