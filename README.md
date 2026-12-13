@@ -98,6 +98,24 @@ Move with **WASD**, the **arrow keys**, or the on-screen touch controls. Press *
 - [Framecraft](https://github.com/Yatharth-Patel2005/framecraft-python-lab) · Practice Python, pandas, and model evaluation.
 - [Quiet Grove](https://github.com/Yatharth-Patel2005/quiet-grove-daily) · Try a mood check-in or a guided journal prompt.
 
+## Repositories
+
+- [ARGON_browser](https://github.com/Yatharth-Patel2005/ARGON_browser)
+- [Crop_Monitoring_DashBoard](https://github.com/Yatharth-Patel2005/Crop_Monitoring_DashBoard)
+- [framecraft-python-lab](https://github.com/Yatharth-Patel2005/framecraft-python-lab)
+- [Gradefold](https://github.com/Yatharth-Patel2005/Gradefold)
+- [Mosslight](https://github.com/Yatharth-Patel2005/Mosslight)
+- [OrbitRelay](https://github.com/Yatharth-Patel2005/OrbitRelay)
+- [Predictive-Maintenance-for-Smart-Manufacturing](https://github.com/Yatharth-Patel2005/Predictive-Maintenance-for-Smart-Manufacturing)
+- [quiet-grove-daily](https://github.com/Yatharth-Patel2005/quiet-grove-daily)
+- [roundbook](https://github.com/Yatharth-Patel2005/roundbook)
+- [Scoresync](https://github.com/Yatharth-Patel2005/Scoresync)
+- [ShiftCheck](https://github.com/Yatharth-Patel2005/ShiftCheck)
+
+## Live projects
+
+- [Velora](https://velora-cinema-sable.vercel.app/) · Explore cinema and concert seating in 3D.
+
 ## Midnight web run
 
 ![Spider-Man shoots two webs across illuminated towers and swings back](https://raw.githubusercontent.com/Yatharth-Patel2005/Yatharth-Patel2005/e47a56b75dac916ce43cba227982af2fe21282f5/assets/spider-swing.svg)
