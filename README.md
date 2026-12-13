@@ -60,7 +60,7 @@ Collect every lantern light, stun nearby roots, and reach the gate. Clear all fi
 
 Move with **WASD**, the **arrow keys**, or the on-screen touch controls. Press **Space** to use your lantern pulse.
 
-[Play Briar Signal ↗](https://yatharth-patel-portfolio.vercel.app/creative/briar-signal/)
+[Play Briar Signal ↗](https://yatharth-patel-portfolio.vercel.app/creative/briar-signal/) · [Source and tests](https://github.com/Yatharth-Patel2005/briar-signal)
 
 ## 🎮 Last Shift
 
@@ -101,6 +101,7 @@ Move with **WASD**, the **arrow keys**, or the on-screen touch controls. Press *
 ## Repositories
 
 - [ARGON_browser](https://github.com/Yatharth-Patel2005/ARGON_browser)
+- [briar-signal](https://github.com/Yatharth-Patel2005/briar-signal)
 - [Crop_Monitoring_DashBoard](https://github.com/Yatharth-Patel2005/Crop_Monitoring_DashBoard)
 - [framecraft-python-lab](https://github.com/Yatharth-Patel2005/framecraft-python-lab)
 - [Gradefold](https://github.com/Yatharth-Patel2005/Gradefold)
