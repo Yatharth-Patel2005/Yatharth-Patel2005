@@ -116,6 +116,7 @@ Move with **WASD**, the **arrow keys**, or the on-screen touch controls. Press *
 ## Live projects
 
 - [Velora](https://velora-cinema-sable.vercel.app/) · Explore cinema and concert seating in 3D.
+- [Orsenne](https://orsenne-six.vercel.app/) · Rotate garments in 3D, switch colours and inspect construction details up close.
 
 ## Midnight web run
 
